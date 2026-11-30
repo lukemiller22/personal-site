@@ -7,7 +7,7 @@
 
   const list = root.querySelector('.quote-list');
   const SEEN_KEY = 'luke-quotes-seen';
-  const {parseQuotes, choiceFor, renderQuote} = window.SiteQuotes;
+  const {parseQuotes, choiceFor, validateDropCaps, renderQuote} = window.SiteQuotes;
 
   const store = {
     read(key) { try { return sessionStorage.getItem(key); } catch (_) { return null; } },
@@ -43,7 +43,9 @@
     if (!window.HOME_QUOTE_DATA) throw new Error('Missing generated home-quote-data.js');
     const {markdown, approved, shapes, sizes} = window.HOME_QUOTE_DATA;
     const art = {shapes, sizes};
-    const selected = selectQuote(parseQuotes(markdown));
+    const quotes = parseQuotes(markdown);
+    validateDropCaps(quotes, approved);
+    const selected = selectQuote(quotes);
     list.replaceChildren(renderQuote(selected, choiceFor(selected, approved), art, {root: '.'}));
   } catch (error) {
     console.error('Homepage quotation:', error);

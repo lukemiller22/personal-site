@@ -31,26 +31,34 @@ window.SiteQuotes = (() => {
     return quotes;
   }
 
-  function hash(value) {
-    let result = 2166136261;
-    for (const char of value) {
-      result ^= char.codePointAt(0);
-      result = Math.imul(result, 16777619);
-    }
-    return result >>> 0;
-  }
-
-  // The same quotation always gets the same initial, so it looks alike wherever it appears.
+  // Each quotation keeps an explicit, unique design in both places where it appears.
   function choiceFor(quote, approved) {
     const letter = quote.text[0].toUpperCase();
     const choices = approved.letters[letter];
     if (!choices?.length) throw new Error(`No approved drop caps for ${letter}`);
-    if (quote.drop_cap) {
-      const chosen = choices.find(choice => choice.id === quote.drop_cap);
-      if (!chosen) throw new Error(`Quotation ${quote.id}: ${quote.drop_cap} is not approved for ${letter}`);
-      return chosen;
+    if (!quote.drop_cap) throw new Error(`Quotation ${quote.id} needs a drop_cap design for ${letter}`);
+    const chosen = choices.find(choice => choice.id === quote.drop_cap);
+    if (!chosen) throw new Error(`Quotation ${quote.id}: ${quote.drop_cap} is not approved for ${letter}`);
+    return chosen;
+  }
+
+  function validateDropCaps(quotes, approved) {
+    const used = new Map();
+    for (const quote of quotes.filter(quote => quote.drop_cap)) {
+      const cap = choiceFor(quote, approved);
+      if (used.has(cap.id)) {
+        throw new Error(`Drop cap ${cap.id} is shared by ${used.get(cap.id)} and ${quote.id}; each quotation needs a unique design`);
+      }
+      used.set(cap.id, quote.id);
     }
-    return choices[hash(quote.id) % choices.length];
+    for (const quote of quotes.filter(quote => !quote.drop_cap)) {
+      const letter = quote.text[0].toUpperCase();
+      const available = (approved.letters[letter] || []).filter(cap => !used.has(cap.id));
+      if (!available.length) {
+        throw new Error(`Quotation ${quote.id}: no unused ${letter} drop caps remain. Ask Luke to choose another ${letter} design from INITIĀLIS before adding this quotation.`);
+      }
+      throw new Error(`Quotation ${quote.id} needs a drop_cap. Unused ${letter} designs: ${available.map(cap => cap.id).join(', ')}`);
+    }
   }
 
   function capImage(id, theme, art, root, lazy) {
@@ -172,5 +180,5 @@ window.SiteQuotes = (() => {
     };
   }
 
-  return {parseQuotes, choiceFor, renderQuote, load, sourceBook};
+  return {parseQuotes, choiceFor, validateDropCaps, renderQuote, load, sourceBook};
 })();

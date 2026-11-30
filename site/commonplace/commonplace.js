@@ -18,7 +18,7 @@
   const bookFilter = page.querySelector('.quote-book-filter');
   const bookLabel = bookFilter.querySelector('span');
   const clearBook = bookFilter.querySelector('button');
-  const {parseQuotes, choiceFor, renderQuote, load, sourceBook} = window.SiteQuotes;
+  const {parseQuotes, choiceFor, validateDropCaps, renderQuote, load, sourceBook} = window.SiteQuotes;
 
   const ROOT = '..';
   const BATCH = 12;  // quotations added each time you near the bottom
@@ -149,8 +149,10 @@
 
   load(ROOT).then(data => {
     art = data.art;
+    const parsed = parseQuotes(data.markdown);
+    validateDropCaps(parsed, data.approved);
     // commonplace/quotes.md has the newest quotation last; this page shows it first.
-    quotes = parseQuotes(data.markdown).reverse().flatMap(quote => {
+    quotes = parsed.reverse().flatMap(quote => {
       try {
         return [{quote, book: quote.source ? sourceBook(quote.url, ROOT) : null, cap: choiceFor(quote, data.approved), haystack: fold(`${quote.text}\n${quote.author}\n${quote.source || ''}`)}];
       } catch (error) {
