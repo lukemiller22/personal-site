@@ -110,3 +110,17 @@ source: The Abolition of Man
 url: ./reading/items/abolition-of-man.html
 
 > But you cannot go on ‘explaining away’ for ever: you will find that you have explained explanation itself away. You cannot go on ‘seeing through’ things for ever. The whole point of seeing through something is to see something through it. It is good that the window should be transparent, because the street or garden beyond it is opaque. How if you saw through the garden too? It is no use trying to ‘see through’ first principles. If you see through everything, then everything is transparent. But a wholly transparent world is an invisible world. To ‘see through’ all things is the same as not to see.
+
+## adler-poets-and-progress
+author: Mortimer Adler
+source: The Syntopicon
+url: ./reading/items/syntopicon.html
+
+> The philosophers and scientists frequently feel assured that they can improve upon their predecessors. The poets, for the most part, wish only to do as well.
+
+## adler-knowledge-and-wisdom
+author: Mortimer Adler
+source: The Syntopicon
+url: ./reading/items/syntopicon.html
+
+> We believe that, with the centuries, knowledge can be steadily increased and learning advanced, but we do not suppose that the same progress can be achieved in wisdom. The individual may grow in wisdom. The race does not seem to.
