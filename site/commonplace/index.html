@@ -18,7 +18,7 @@
     <link rel="preload" href="../fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../styles.css?v=5" />
     <link rel="stylesheet" href="../quotes.css?v=1" />
-    <link rel="stylesheet" href="./commonplace.css?v=2" />
+    <link rel="stylesheet" href="./commonplace.css?v=3" />
     <script src="../main.js" defer></script>
     <link rel="icon" type="image/png" sizes="256x256" href="../favicon/favicon.png?v=2" />
   </head>
@@ -46,6 +46,7 @@
           <input id="quote-search-input" type="search" name="q" placeholder="Search quotes, authors, and books" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
           <button class="quote-search__clear" type="button" aria-label="Clear search" hidden><span aria-hidden="true"></span></button>
         </form>
+        <p class="quote-book-filter" hidden><span></span><button type="button">Show all books</button></p>
         <p class="quote-status" role="status" aria-live="polite"></p>
 
         <ul class="quote-list quote-list--archive" aria-label="Quotations"></ul>
@@ -54,7 +55,7 @@
       </main>
     </div>
     <script src="../home-quote-data.js?v=9"></script>
-    <script src="../quote-core.js?v=3"></script>
-    <script src="./commonplace.js?v=3"></script>
+    <script src="../quote-core.js?v=4"></script>
+    <script src="./commonplace.js?v=4"></script>
   </body>
 </html>

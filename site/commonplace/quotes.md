@@ -23,6 +23,12 @@ These quotations appear in two places: the homepage shows one at random, and the
 search bar. Newest means last in this file, so add new quotations at the bottom.
 Remove an entire section to remove its quote from both.
 
+A quotation whose `source:` and `url:` cite a Reading page also contributes to that
+book's Commonplace linked reference. Run `python3 scripts/render-reading.py` after
+editing quotations to update those cards and counts. The card opens Commonplace
+with an exact book filter (`?book=<reading-slug>`); searches can narrow that selection,
+and "Show all books" removes the filter.
+
 The hosted site reads this file directly. If you preview by opening `index.html`
 as a `file:///` URL, run `python3 scripts/build-home-quote-data.py` from the project root after editing
 this file, then reload the page. This refreshes the browser-safe local snapshot;

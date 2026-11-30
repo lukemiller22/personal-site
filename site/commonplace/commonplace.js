@@ -15,7 +15,10 @@
   const status = page.querySelector('.quote-status');
   const list = page.querySelector('.quote-list');
   const sentinel = page.querySelector('.quote-sentinel');
-  const {parseQuotes, choiceFor, renderQuote, load} = window.SiteQuotes;
+  const bookFilter = page.querySelector('.quote-book-filter');
+  const bookLabel = bookFilter.querySelector('span');
+  const clearBook = bookFilter.querySelector('button');
+  const {parseQuotes, choiceFor, renderQuote, load, sourceBook} = window.SiteQuotes;
 
   const ROOT = '..';
   const BATCH = 12;  // quotations added each time you near the bottom
@@ -25,6 +28,8 @@
   let quotes = [];   // every quotation: {quote, cap, haystack}, newest first
   let matches = [];  // the ones that fit the current search
   let terms = [];
+  let book = new URLSearchParams(location.search).get('book') || '';
+  let bookQuotes = [];
   let shown = 0;     // how many of `matches` are on the page
 
   // Case, accents, curly versus straight quotes, and dashes don't matter when searching.
@@ -83,9 +88,9 @@
   const count = n => `${n} ${n === 1 ? 'quote' : 'quotes'}`;
 
   function updateStatus() {
-    if (!terms.length) status.textContent = count(quotes.length);
+    if (!terms.length) status.textContent = count(bookQuotes.length);
     else if (!matches.length) status.textContent = `No quotes match “${input.value.trim()}”.`;
-    else status.textContent = `${matches.length} of ${count(quotes.length)}`;
+    else status.textContent = `${matches.length} of ${count(bookQuotes.length)}`;
   }
 
   function syncUrl() {
@@ -94,6 +99,8 @@
       const value = input.value.trim();
       if (value) url.searchParams.set('q', value);
       else url.searchParams.delete('q');
+      if (book) url.searchParams.set('book', book);
+      else url.searchParams.delete('book');
       url.hash = '';
       history.replaceState(null, '', url);
     } catch (_) {}
@@ -101,8 +108,11 @@
 
   function search({updateUrl = true} = {}) {
     terms = fold(input.value).split(/\s+/).filter(Boolean);
+    bookQuotes = book ? quotes.filter(entry => entry.book === book) : quotes;
+    bookFilter.hidden = !book;
+    bookLabel.textContent = book ? `From ${bookQuotes[0]?.quote.source || 'the selected book'}` : '';
     // Every word typed has to appear somewhere in the quotation, its author, or its source.
-    matches = terms.length ? quotes.filter(entry => terms.every(term => entry.haystack.includes(term))) : quotes;
+    matches = terms.length ? bookQuotes.filter(entry => terms.every(term => entry.haystack.includes(term))) : bookQuotes;
     clear.hidden = !input.value;
     showFirstBatch();
     updateStatus();
@@ -117,6 +127,11 @@
 
   input.addEventListener('input', () => search());
   clear.addEventListener('click', clearSearch);
+  clearBook.addEventListener('click', () => {
+    book = '';
+    search();
+    input.focus();
+  });
   input.addEventListener('keydown', event => {
     if (event.key === 'Escape' && input.value) {
       event.preventDefault();
@@ -137,14 +152,14 @@
     // commonplace/quotes.md has the newest quotation last; this page shows it first.
     quotes = parseQuotes(data.markdown).reverse().flatMap(quote => {
       try {
-        return [{quote, cap: choiceFor(quote, data.approved), haystack: fold(`${quote.text}\n${quote.author}\n${quote.source || ''}`)}];
+        return [{quote, book: quote.source ? sourceBook(quote.url, ROOT) : null, cap: choiceFor(quote, data.approved), haystack: fold(`${quote.text}\n${quote.author}\n${quote.source || ''}`)}];
       } catch (error) {
         console.error('Commonplace:', error);  // one bad entry shouldn't hide the rest
         return [];
       }
     });
 
-    // A shared link can carry a search (?q=word) or point at one quotation (#its-id).
+    // Shared links preserve a source book (?book=slug), a search (?q=word), or a quotation (#its-id).
     input.value = new URLSearchParams(location.search).get('q') || '';
     search({updateUrl: false});
 

@@ -95,6 +95,29 @@ html[data-theme="dark"] {
 
 /* A line under the bar says how many quotations you are looking at. It keeps its height
    when empty, so the list never jumps. */
+.quote-book-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin: 16px 2px 0;
+  color: var(--muted);
+  font-size: var(--text-meta);
+  overflow-wrap: anywhere;
+}
+.quote-book-filter[hidden] { display: none; }
+.quote-book-filter button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.quote-book-filter button:is(:hover, :focus-visible) { color: var(--text); }
+
 .quote-status {
   min-height: 20px;
   margin: 14px 2px 0;
@@ -119,6 +142,6 @@ html[data-theme="dark"] {
   html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; }
   body { background: #fff; }
   .site-shell { width: 100%; padding: 0; }
-  .site-nav, .theme-toggle, .skip-link, .quote-search, .quote-status { display: none; }
+  .site-nav, .theme-toggle, .skip-link, .quote-search, .quote-status, .quote-book-filter button { display: none; }
   .quote-item { break-inside: avoid; }
 }

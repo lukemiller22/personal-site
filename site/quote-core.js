@@ -77,6 +77,19 @@ window.SiteQuotes = (() => {
     return url.href;
   }
 
+  // Match the cited Reading page, not a book title mentioned in the quotation's text.
+  function sourceBook(raw, root = '.') {
+    try {
+      const href = sourceLink(raw, root);
+      if (!href) return null;
+      const url = new URL(href);
+      if (url.origin !== location.origin && url.host !== 'lukemiller.site') return null;
+      return decodeURIComponent(url.pathname).match(/\/reading\/items\/([a-z0-9]+(?:-[a-z0-9]+)*)\.html$/)?.[1] || null;
+    } catch (_) {
+      return null;
+    }
+  }
+
   // `art` is the drop-cap data from load(): each design's wrap contour and pixel size.
   // Options: root (see the top of this file), and lazy (let the browser hold back the
   // drop-cap images until the quotation is near the screen).
@@ -159,5 +172,5 @@ window.SiteQuotes = (() => {
     };
   }
 
-  return {parseQuotes, choiceFor, renderQuote, load};
+  return {parseQuotes, choiceFor, renderQuote, load, sourceBook};
 })();
