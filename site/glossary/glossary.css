@@ -1,5 +1,5 @@
-/* A single reading column, with letter dividers and quiet source information. */
-.glossary-letter { margin-top: 48px; }
+/* A single reading column using the shared prose quotation and citation design. */
+.glossary-letter { margin-top: 64px; }
 .glossary-letter:first-of-type { margin-top: 0; }
 .glossary-letter > h2 {
   margin: 0 0 24px;
@@ -11,7 +11,7 @@
   scroll-margin-top: 24px;
 }
 .glossary-letter dl { margin: 0; }
-.glossary-entry + .glossary-entry { margin-top: 36px; }
+.glossary-entry + .glossary-entry { margin-top: 56px; }
 .glossary-entry dt h3 {
   margin: 0 0 12px;
   font-family: var(--font-serif);
@@ -25,13 +25,15 @@
   font-size: var(--text-prose);
   line-height: var(--leading-prose);
 }
-.glossary-source {
-  color: var(--muted);
-  font-size: 1rem;
-  line-height: 1.5;
+.glossary-quotation .prose-block:last-child { margin-bottom: 0; }
+.glossary-notes .glossary-label {
+  margin: 0 0 12px;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 24px;
 }
-.glossary-source p { margin: 8px 0 0; }
-.glossary-label { font-weight: 600; }
+.glossary-notes .prose-block:last-child { margin-bottom: 0; }
 .glossary-letters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
 .glossary-letters a { padding: 8px 12px; }
 .glossary-entry { overflow-wrap: anywhere; }

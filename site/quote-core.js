@@ -1,4 +1,5 @@
-// What the homepage quotation and the Commonplace page share: reading commonplace/quotes.md and the
+// What the homepage quotation and the Commonplace page share: reading commonplace/quotes-data.txt
+// (assembled from the notes in commonplace/quotes/ by scripts/build-home-quote-data.py) and the
 // drop-cap data, choosing each quotation's decorative initial, and building its markup.
 // The approved cap IDs and their labels live in letters/approved.json; the matching PNGs
 // live beside that manifest.
@@ -27,7 +28,7 @@ window.SiteQuotes = (() => {
       if (!/^[A-Za-z]/.test(quote.text)) throw new Error(`Quotation ${id} must start with A–Z`);
       quotes.push(quote);
     }
-    if (!quotes.length) throw new Error('No quotations found in commonplace/quotes.md');
+    if (!quotes.length) throw new Error('No quotations found');
     return quotes;
   }
 
@@ -76,7 +77,7 @@ window.SiteQuotes = (() => {
     return image;
   }
 
-  // A relative url in commonplace/quotes.md is relative to the site's top folder, wherever the page is.
+  // A relative quotation url is relative to the site's top folder, wherever the page is.
   function sourceLink(raw, root) {
     if (!raw) return null;
     const url = new URL(raw, new URL(`${root}/`, document.baseURI));
@@ -167,7 +168,7 @@ window.SiteQuotes = (() => {
       return {markdown, approved, art: {shapes, sizes}};
     }
     const [markdownResponse, approvedResponse, shapesResponse] = await Promise.all([
-      fetch(`${root}/commonplace/quotes.md`, {cache: 'no-store'}),
+      fetch(`${root}/commonplace/quotes-data.txt`, {cache: 'no-store'}),
       fetch(`${root}/letters/approved.json`, {cache: 'no-store'}),
       fetch(`${root}/letters/shapes.json`, {cache: 'no-store'}),
     ]);

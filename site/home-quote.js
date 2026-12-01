@@ -1,6 +1,6 @@
 // Render from the generated snapshot synchronously, before the parser reaches the
 // sections below. Waiting for a fetch here would move those sections after first paint.
-// Rebuild the snapshot after editing commonplace/quotes.md or the drop-cap data.
+// Rebuild the snapshot after editing a quotation note or the drop-cap data.
 (() => {
   const root = document.querySelector('.home-quote');
   if (!root) return;

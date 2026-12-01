@@ -1,4 +1,4 @@
-// The Commonplace page lists every quotation in commonplace/quotes.md, newest (last in the file) first.
+// The Commonplace page lists every quotation, newest first (last in commonplace/quotes-data.txt).
 // Reading the file and building a quotation are in ../quote-core.js, shared with the
 // homepage, so a quotation looks the same in both places.
 //
@@ -151,7 +151,7 @@
     art = data.art;
     const parsed = parseQuotes(data.markdown);
     validateDropCaps(parsed, data.approved);
-    // commonplace/quotes.md has the newest quotation last; this page shows it first.
+    // The quotation file has the newest quotation last; this page shows it first.
     quotes = parsed.reverse().flatMap(quote => {
       try {
         return [{quote, book: quote.source ? sourceBook(quote.url, ROOT) : null, cap: choiceFor(quote, data.approved), haystack: fold(`${quote.text}\n${quote.author}\n${quote.source || ''}`)}];
