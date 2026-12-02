@@ -1,4 +1,5 @@
-/* A single reading column using the shared prose quotation and citation design. */
+/* Letter dividers span the page column. Entries use the prose measure. */
+.glossary-page .essay-body { max-width: none; }
 .glossary-letter:not([hidden]) ~ .glossary-letter { margin-top: 72px; }
 .glossary-letter > h2 {
   margin: 0 0 24px;
@@ -9,7 +10,7 @@
   font-size: var(--text-prose);
   scroll-margin-top: 24px;
 }
-.glossary-letter dl { margin: 0; }
+.glossary-letter dl { max-width: var(--measure); margin: 0; }
 .glossary-entry:not([hidden]) ~ .glossary-entry { margin-top: 64px; }
 .glossary-entry dt h3 {
   margin: 0 0 8px;
