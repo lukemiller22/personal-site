@@ -135,3 +135,11 @@ url: ./reading/items/on-the-reading-of-old-books.html
 drop_cap: e-r2
 
 > Every age has its own outlook. It is specially good at seeing certain truths and specially liable to make certain mistakes. We all, therefore, need the books that will correct the characteristic mistakes of our own period. And that means the old books.
+
+## lewis-sea-breeze
+author: C. S. Lewis
+source: On the Reading of Old Books
+url: ./reading/items/on-the-reading-of-old-books.html
+drop_cap: t-1vtfzdb
+
+> The only palliative is to keep the clean sea breeze of the centuries blowing through our minds, and this can be done only by reading old books. Not, of course, that there is any magic about the past. People were no cleverer then than they are now; they made as many mistakes as we. But not the same mistakes... Two heads are better than one, not because either is infallible, but because they are unlikely to go wrong in the same direction.

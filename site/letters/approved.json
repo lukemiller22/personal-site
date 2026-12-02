@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source": "User-approved INITIĀLIS designs, 2026-11-11",
+  "source": "User-approved INITI\u0100LIS designs, 2026-11-11",
   "letters": {
     "A": [
       {
@@ -9,7 +9,7 @@
       },
       {
         "id": "a-p02",
-        "name": "Criblé"
+        "name": "Cribl\u00e9"
       },
       {
         "id": "a-p12",
@@ -87,7 +87,7 @@
       },
       {
         "id": "f-p05",
-        "name": "Pointillé"
+        "name": "Pointill\u00e9"
       },
       {
         "id": "f-r3",
@@ -201,7 +201,7 @@
       },
       {
         "id": "m-p05",
-        "name": "Pointillé"
+        "name": "Pointill\u00e9"
       }
     ],
     "N": [
@@ -312,6 +312,10 @@
       {
         "id": "t-p06",
         "name": "Ruled ground"
+      },
+      {
+        "id": "t-1vtfzdb",
+        "name": "Federo circle"
       }
     ],
     "U": [
@@ -357,7 +361,7 @@
       },
       {
         "id": "w-p05",
-        "name": "Pointillé"
+        "name": "Pointill\u00e9"
       },
       {
         "id": "w-p08",
