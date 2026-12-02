@@ -127,3 +127,11 @@ url: ./reading/items/studies-in-words.html
 drop_cap: v-p06
 
 > Verbicide, the murder of a word, happens in many ways. Inflation is one of the commonest; those who taught us to say awfully for ‘very’, tremendous for ‘great’, sadism for ‘cruelty’, and unthinkable for ‘undesirable’ were verbicides... But the greatest cause of verbicide is the fact that most people are obviously far more anxious to express their approval and disapproval of things than to describe them. Hence the tendency of words to become less descriptive and more evaluative; then to become evaluative, while still retaining some hint of the sort of goodness or badness implied; and to end up by being purely evaluative—useless synonyms for good or for bad.
+
+## lewis-every-age
+author: C. S. Lewis
+source: On the Reading of Old Books
+url: ./reading/items/on-the-reading-of-old-books.html
+drop_cap: e-r2
+
+> Every age has its own outlook. It is specially good at seeing certain truths and specially liable to make certain mistakes. We all, therefore, need the books that will correct the characteristic mistakes of our own period. And that means the old books.
