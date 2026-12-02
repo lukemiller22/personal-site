@@ -1,6 +1,5 @@
 /* A single reading column using the shared prose quotation and citation design. */
-.glossary-letter { margin-top: 72px; }
-.glossary-letter:first-of-type { margin-top: 0; }
+.glossary-letter:not([hidden]) ~ .glossary-letter { margin-top: 72px; }
 .glossary-letter > h2 {
   margin: 0 0 24px;
   padding-bottom: 12px;
@@ -11,7 +10,7 @@
   scroll-margin-top: 24px;
 }
 .glossary-letter dl { margin: 0; }
-.glossary-entry + .glossary-entry { margin-top: 64px; }
+.glossary-entry:not([hidden]) ~ .glossary-entry { margin-top: 64px; }
 .glossary-entry dt h3 {
   margin: 0 0 8px;
   font-family: var(--font-serif);
@@ -41,6 +40,32 @@
   padding-left: 1.25em;
 }
 .glossary-notes li + li { margin-top: 4px; }
-.glossary-letters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
-.glossary-letters a { padding: 8px 12px; }
 .glossary-entry { overflow-wrap: anywhere; }
+
+.glossary-page .article-header { margin-bottom: 32px; }
+.glossary-controls { margin-bottom: 28px; }
+.glossary-letters { display: flex; flex-wrap: wrap; margin: 6px 0 0 -8px; }
+.glossary-letters button {
+  border: 0;
+  background: transparent;
+  min-width: 36px;
+  min-height: 44px;
+  padding: 0 8px;
+  color: var(--muted);
+  font: inherit;
+  font-size: var(--text-meta);
+  cursor: pointer;
+}
+.glossary-letters button:is(:hover, :focus-visible) { color: var(--link); }
+.glossary-letters button[aria-pressed="true"] {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.glossary-controls [role="status"]:not(.visually-hidden) {
+  margin: 16px 0 0;
+  color: var(--muted);
+}
+@media print {
+  .glossary-controls { display: none; }
+}
