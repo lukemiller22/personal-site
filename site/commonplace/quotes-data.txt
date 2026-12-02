@@ -119,3 +119,11 @@ url: ./reading/items/experiment-in-criticism.html
 drop_cap: w-r1
 
 > We sit down before the picture in order to have something done to us, not that we may do things with it. The first demand any work of any art makes upon us is surrender. Look. Listen. Receive. Get yourself out of the way. (There is no good asking first whether the work before you deserves such a surrender, for until you have surrendered you cannot possibly find out.)
+
+## lewis-verbicide
+author: C. S. Lewis
+source: Studies in Words
+url: ./reading/items/studies-in-words.html
+drop_cap: v-p06
+
+> Verbicide, the murder of a word, happens in many ways. Inflation is one of the commonest; those who taught us to say awfully for ‘very’, tremendous for ‘great’, sadism for ‘cruelty’, and unthinkable for ‘undesirable’ were verbicides... But the greatest cause of verbicide is the fact that most people are obviously far more anxious to express their approval and disapproval of things than to describe them. Hence the tendency of words to become less descriptive and more evaluative; then to become evaluative, while still retaining some hint of the sort of goodness or badness implied; and to end up by being purely evaluative—useless synonyms for good or for bad.
