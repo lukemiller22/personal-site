@@ -143,3 +143,11 @@ url: ./reading/items/on-the-reading-of-old-books.html
 drop_cap: t-1vtfzdb
 
 > The only palliative is to keep the clean sea breeze of the centuries blowing through our minds, and this can be done only by reading old books. Not, of course, that there is any magic about the past. People were no cleverer then than they are now; they made as many mistakes as we. But not the same mistakes... Two heads are better than one, not because either is infallible, but because they are unlikely to go wrong in the same direction.
+
+## carson-real-knowledge
+author: D. A. Carson
+source: Exegetical Fallacies
+url: ./reading/items/exegetical-fallacies.html
+drop_cap: t-5x4cbw
+
+> This does not mean real knowledge is impossible. Rather, it means that real knowledge is close to impossible if we fail to recognize our own assumptions, questions, interests, and biases; but if we recognize them and, in dialogue with the text, seek to make allowances for them, we will be better able to avoid confusing our own world-views with those of the biblical writers.
