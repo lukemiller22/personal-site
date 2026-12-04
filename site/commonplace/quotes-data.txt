@@ -159,3 +159,11 @@ url: ./reading/items/on-the-reading-of-old-books.html
 drop_cap: n-r2
 
 > Nothing strikes me more when I read the controversies of past ages than the fact that both sides were usually assuming without question a good deal which we should now absolutely deny. They thought that they were as completely opposed as two sides could be, but in fact they were all the time secretly united—united with each other and against earlier and later ages—by a great mass of common assumptions.
+
+## glyer-art-of-giving-feedback
+author: Diana Pavlac Glyer
+source: Bandersnatch, chapter 5
+url: ./reading/items/bandersnatch.html
+drop_cap: t-1vtfzdb
+
+> There is an art to giving feedback. It is common for critics to offer diagnoses: This is boring. This is choppy. This character isn’t working. The storyline is predictable. The scansion is off. It is often more helpful to offer specific suggestions: Shorten the dialogue. Pick up the pace. Combine these three paragraphs. Invert these two lines. Envision a possibility they may not have considered. Or suggest an alternative they may not have thought of. There is also an art to receiving advice. Suggestions may be most helpful while the paint is still wet and the ink hasn’t dried. Inviting feedback early can make a big difference. And, ultimately, it is important to remember that the word “author” is related to the word “authority.” The choice to accept, or reject, or modify the advice that is offered always remains under the author’s control.
