@@ -1,72 +1,60 @@
-/* Letter dividers span the page column. Entries use the prose measure. */
-.glossary-page .essay-body { max-width: none; }
-.glossary-letter:not([hidden]) ~ .glossary-letter { margin-top: 72px; }
+.glossary-page .article-header { margin-bottom: 32px; }
+.glossary-controls { max-width: var(--measure); }
+.glossary-controls [role="status"]:not(.visually-hidden) { margin: 16px 0; color: var(--muted); }
+.glossary-letters {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 6px 0 28px -8px;
+}
+.glossary-letters a {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  min-height: 44px;
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  color: var(--muted);
+  text-decoration: none;
+}
+.glossary-letters a:is(:hover, :focus-visible) { color: var(--link); text-decoration: underline; }
+.glossary-letter:not([hidden]) ~ .glossary-letter { margin-top: 48px; }
 .glossary-letter > h2 {
   margin: 0 0 24px;
-  padding-bottom: 12px;
+  padding-bottom: 8px;
   border-bottom: 1px solid var(--rule);
   color: var(--muted);
   font-family: var(--font-serif);
   font-size: var(--text-prose);
   scroll-margin-top: 24px;
 }
-.glossary-letter dl { max-width: var(--measure); margin: 0; }
-.glossary-entry:not([hidden]) ~ .glossary-entry { margin-top: 64px; }
-.glossary-entry dt h3 {
-  margin: 0 0 8px;
+.glossary-letter dl, .glossary-entry dd { margin: 0; }
+.glossary-entry { overflow-wrap: anywhere; }
+.glossary-entry:not([hidden]) ~ .glossary-entry { margin-top: 28px; }
+.glossary-entry h3 {
+  margin: 0 0 6px;
   font-family: var(--font-serif);
   font-size: var(--text-h2);
   scroll-margin-top: 24px;
 }
-.glossary-entry dd { margin: 0; }
-.glossary-definition p {
-  margin: 0 0 16px;
+.glossary-entry h3 a { text-decoration-color: var(--underline); }
+.glossary-entry h3 a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
+.glossary-definition {
+  margin: 0;
   font-family: var(--font-serif);
   font-size: var(--text-prose);
   line-height: var(--leading-prose);
 }
-.glossary-quotation .prose-quotation { margin-block: 24px; }
-.glossary-quotation .prose-block:last-child { margin-bottom: 0; }
-.glossary-notes .glossary-label {
-  margin: 0 0 6px;
+.glossary-source, .glossary-return {
+  margin: 6px 0 0;
+  color: var(--muted);
   font-family: var(--font-sans);
-  font-size: var(--text-base);
-  font-weight: 600;
-  line-height: 24px;
-}
-.glossary-notes .prose-block:last-child { margin-bottom: 0; }
-.glossary-notes .prose-list > ul {
-  font-size: var(--text-row);
-  line-height: 1.5;
-  padding-left: 1.25em;
-}
-.glossary-notes li + li { margin-top: 4px; }
-.glossary-entry { overflow-wrap: anywhere; }
-
-.glossary-page .article-header { margin-bottom: 32px; }
-.glossary-controls { margin-bottom: 28px; }
-.glossary-letters { display: flex; flex-wrap: wrap; margin: 6px 0 0 -8px; }
-.glossary-letters button {
-  border: 0;
-  background: transparent;
-  min-width: 36px;
-  min-height: 44px;
-  padding: 0 8px;
-  color: var(--muted);
-  font: inherit;
   font-size: var(--text-meta);
-  cursor: pointer;
+  line-height: 1.5;
 }
-.glossary-letters button:is(:hover, :focus-visible) { color: var(--link); }
-.glossary-letters button[aria-pressed="true"] {
-  color: var(--text);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.glossary-controls [role="status"]:not(.visually-hidden) {
-  margin: 16px 0 0;
-  color: var(--muted);
-}
+.glossary-source em { font-family: var(--font-serif); }
+.glossary-return { margin: 0 0 12px; }
+.glossary-return a { color: inherit; }
+.glossary-term .article-header { margin-bottom: 24px; }
 @media print {
-  .glossary-controls { display: none; }
+  .glossary-controls, .glossary-letters { display: none; }
 }

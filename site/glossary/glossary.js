@@ -3,49 +3,41 @@
   const form = controls.querySelector('form');
   const input = form.querySelector('input');
   const clear = form.querySelector('.quote-search__clear');
-  const letters = controls.querySelector('.glossary-letters');
+  const letters = document.querySelector('.glossary-letters');
   const status = controls.querySelector('[role="status"]');
   const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
     .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-');
   const sections = Array.from(document.querySelectorAll('.glossary-letter'), section => ({
     section,
-    letter: section.querySelector('h2').textContent.trim(),
     entries: Array.from(section.querySelectorAll('.glossary-entry'), element => ({
       element,
-      text: fold(element.innerText)
+      text: fold(element.innerText + " " + element.dataset.search)
     }))
   }));
 
-  function filter(letter = 'All') {
+  function filter() {
     const words = fold(input.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
     for (const group of sections) {
       let visible = 0;
       for (const {element, text} of group.entries) {
-        element.hidden = (letter !== 'All' && group.letter !== letter) || !words.every(word => text.includes(word));
+        element.hidden = !words.every(word => text.includes(word));
         if (!element.hidden) visible++;
       }
       group.section.hidden = visible === 0;
       count += visible;
-    }
-    for (const button of letters.children) {
-      button.setAttribute('aria-pressed', String(button.textContent === letter));
     }
     clear.hidden = !input.value;
     status.classList.toggle('visually-hidden', count > 0);
     status.textContent = count ? count + (count === 1 ? ' term' : ' terms') : 'No glossary terms match your search.';
   }
 
-  for (const letter of ['All', ...sections.map(group => group.letter)]) {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.textContent = letter;
-    button.addEventListener('click', () => {
+  letters.addEventListener('click', event => {
+    if (event.target.closest('a') && input.value) {
       input.value = '';
-      filter(letter);
-    });
-    letters.append(button);
-  }
+      filter();
+    }
+  });
 
   function clearSearch() {
     input.value = '';

@@ -136,14 +136,6 @@ drop_cap: e-r2
 
 > Every age has its own outlook. It is specially good at seeing certain truths and specially liable to make certain mistakes. We all, therefore, need the books that will correct the characteristic mistakes of our own period. And that means the old books.
 
-## lewis-sea-breeze
-author: C. S. Lewis
-source: On the Reading of Old Books
-url: ./reading/items/on-the-reading-of-old-books.html
-drop_cap: t-1vtfzdb
-
-> The only palliative is to keep the clean sea breeze of the centuries blowing through our minds, and this can be done only by reading old books. Not, of course, that there is any magic about the past. People were no cleverer then than they are now; they made as many mistakes as we. But not the same mistakes... Two heads are better than one, not because either is infallible, but because they are unlikely to go wrong in the same direction.
-
 ## carson-real-knowledge
 author: D. A. Carson
 source: Exegetical Fallacies
@@ -151,3 +143,19 @@ url: ./reading/items/exegetical-fallacies.html
 drop_cap: t-5x4cbw
 
 > This does not mean real knowledge is impossible. Rather, it means that real knowledge is close to impossible if we fail to recognize our own assumptions, questions, interests, and biases; but if we recognize them and, in dialogue with the text, seek to make allowances for them, we will be better able to avoid confusing our own world-views with those of the biblical writers.
+
+## carson-drift-toward-holiness
+author: D. A. Carson
+source: For the Love of God
+url: ./reading/items/for-the-love-of-god.html
+drop_cap: p-p02
+
+> People do not drift toward Holiness. Apart from grace-driven effort, people do not gravitate toward godliness, prayer, obedience to Scripture, faith, and delight in the Lord. We drift toward compromise and call it tolerance; we drift toward disobedience and call it freedom; we drift toward superstition and call it faith. We cherish the indiscipline of lost self-control and call it relaxation; we slouch toward prayerlessness and delude ourselves into thinking we have escaped legalism; we slide toward godlessness and convince ourselves we have been liberated.
+
+## lewis-common-assumptions
+author: C. S. Lewis
+source: On the Reading of Old Books
+url: ./reading/items/on-the-reading-of-old-books.html
+drop_cap: n-r2
+
+> Nothing strikes me more when I read the controversies of past ages than the fact that both sides were usually assuming without question a good deal which we should now absolutely deny. They thought that they were as completely opposed as two sides could be, but in fact they were all the time secretly united—united with each other and against earlier and later ages—by a great mass of common assumptions.

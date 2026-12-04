@@ -71,17 +71,6 @@
 .list-detail .option-box { width: 12px; height: 12px; flex-basis: 12px; }
 .list-detail-extra { margin-top: 48px; }
 
-/* Consecutive images in detail-page notes share a quiet, two-column gallery. */
-.list-detail .image-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px 24px;
-  margin: 28px 0 32px;
-}
-.list-detail .image-gallery .essay-figure { min-width: 0; margin: 0; }
-.list-detail .image-gallery img { aspect-ratio: 1; object-fit: contain; }
-.list-detail .image-gallery figcaption { margin-top: 10px; font-style: normal; }
-
 /* List view: the same row rhythm as Writing and Reading. */
 .list-index { list-style: none; margin: 28px 0 0; padding: 0; }
 
@@ -107,7 +96,6 @@
 }
 
 @media (max-width: 460px) {
-  .list-detail .image-gallery { grid-template-columns: minmax(0, 1fr); }
   .list-index-row { grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; }
   .list-index-row h2 { grid-column: 1 / -1; }
   .list-index-type, .list-index-row time { line-height: 18px; }
