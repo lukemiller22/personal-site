@@ -1,4 +1,5 @@
 const toggle = document.querySelector('.theme-toggle');
+const GOATCOUNTER_ENDPOINT = 'https://lukemiller.goatcounter.com/count';
 
 // Local file previews need the filename that the web server supplies for a directory.
 if (location.protocol === 'file:') {
@@ -33,3 +34,11 @@ toggle.addEventListener('click', () => {
   setTheme(next);
   try { localStorage.setItem('luke-theme', next); } catch (_) {}
 });
+
+if (location.origin === 'https://lukemiller.site') {
+  const analytics = document.createElement('script');
+  analytics.async = true;
+  analytics.dataset.goatcounter = GOATCOUNTER_ENDPOINT;
+  analytics.src = 'https://gc.zgo.at/count.js';
+  document.head.append(analytics);
+}
