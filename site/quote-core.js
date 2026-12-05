@@ -83,6 +83,7 @@ window.SiteQuotes = (() => {
     const url = new URL(raw, new URL(`${root}/`, document.baseURI));
     const relative = !/^[a-z][a-z0-9+.-]*:/i.test(raw) && !raw.startsWith('//');
     if (!relative && !['http:', 'https:'].includes(url.protocol)) throw new Error(`Unsupported source URL: ${raw}`);
+    if (url.protocol === 'file:' && url.pathname.endsWith('/')) url.pathname += 'index.html';
     return url.href;
   }
 
@@ -93,7 +94,7 @@ window.SiteQuotes = (() => {
       if (!href) return null;
       const url = new URL(href);
       if (url.origin !== location.origin && url.host !== 'lukemiller.site') return null;
-      return decodeURIComponent(url.pathname).match(/\/reading\/items\/([a-z0-9]+(?:-[a-z0-9]+)*)\.html$/)?.[1] || null;
+      return decodeURIComponent(url.pathname).match(/\/reading\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:index\.html)?$/)?.[1] || null;
     } catch (_) {
       return null;
     }
