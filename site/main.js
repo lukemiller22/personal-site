@@ -3,7 +3,10 @@ const toggle = document.querySelector('.theme-toggle');
 // Local file previews need the filename that the web server supplies for a directory.
 if (location.protocol === 'file:') {
   for (const link of document.querySelectorAll('a[href]')) {
-    const url = new URL(link.href);
+    const href = link.getAttribute('href');
+    const url = href.startsWith('/') && !href.startsWith('//')
+      ? new URL('.' + href, document.currentScript.src)
+      : new URL(link.href);
     if (url.protocol === 'file:' && url.pathname.endsWith('/')) {
       url.pathname += 'index.html';
       link.href = url.href;
