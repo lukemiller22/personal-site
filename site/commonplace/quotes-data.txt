@@ -162,8 +162,8 @@ drop_cap: n-r2
 
 ## glyer-art-of-giving-feedback
 author: Diana Pavlac Glyer
-source: Bandersnatch, chapter 5
+source: Bandersnatch, chapter 8
 url: ./reading/bandersnatch/
-drop_cap: t-1vtfzdb
+drop_cap: i-r4
 
-> There is an art to giving feedback. It is common for critics to offer diagnoses: This is boring. This is choppy. This character isn’t working. The storyline is predictable. The scansion is off. It is often more helpful to offer specific suggestions: Shorten the dialogue. Pick up the pace. Combine these three paragraphs. Invert these two lines. Envision a possibility they may not have considered. Or suggest an alternative they may not have thought of. There is also an art to receiving advice. Suggestions may be most helpful while the paint is still wet and the ink hasn’t dried. Inviting feedback early can make a big difference. And, ultimately, it is important to remember that the word “author” is related to the word “authority.” The choice to accept, or reject, or modify the advice that is offered always remains under the author’s control.
+> Ideas arise in conversation. Projects emerge when two strong personalities argue, and then, intrigued by new possibilities, agree to work together. A quiet suggestion leads to a whole new point of view. Caustic critique gives rise to a different vision altogether. Two inventions by two different creators take shape along parallel lines, enhancing both. An idea contributed by someone from an entirely different discipline proves the key to breakthrough. Collaborators combine knowledge and experience from wildly different sources, providing needed information that others do not (and could not) know. More and more, normal creativity starts to look a lot less like a lone genius struck with a single breathtaking insight and a whole lot more like a series of sparks coming from different directions, each spark inspiring something new.
