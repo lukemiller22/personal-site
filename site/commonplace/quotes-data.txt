@@ -167,3 +167,27 @@ url: ./reading/bandersnatch/
 drop_cap: i-r4
 
 > Ideas arise in conversation. Projects emerge when two strong personalities argue, and then, intrigued by new possibilities, agree to work together. A quiet suggestion leads to a whole new point of view. Caustic critique gives rise to a different vision altogether. Two inventions by two different creators take shape along parallel lines, enhancing both. An idea contributed by someone from an entirely different discipline proves the key to breakthrough. Collaborators combine knowledge and experience from wildly different sources, providing needed information that others do not (and could not) know. More and more, normal creativity starts to look a lot less like a lone genius struck with a single breathtaking insight and a whole lot more like a series of sparks coming from different directions, each spark inspiring something new.
+
+## chesterton-room-to-run-wild
+author: G. K. Chesterton
+source: Orthodoxy
+url: ./reading/orthodoxy/
+drop_cap: c-p08
+
+> Christianity came in here as before. It came in startlingly with a sword, and clove one thing from another. It divided the crime from the criminal. The criminal we must forgive unto seventy times seven. The crime we must not forgive at all... There was room for wrath and love to run wild. And the more I considered Christianity, the more I found that while it had established a rule and order, the chief aim of that order was to give room for good things to run wild.
+
+## chesterton-do-it-again
+author: G. K. Chesterton
+source: Orthodoxy
+url: ./reading/orthodoxy/
+drop_cap: b-p06
+
+> Because children have abounding vitality, because they are in spirit fierce and free, therefore they want things repeated and unchanged. They always say, "Do it again"; and the grown-up person does it again until he is nearly dead. For grown-up people are not strong enough to exult in monotony. But perhaps God is strong enough to exult in monotony. It is possible that God says every morning, "Do it again" to the sun; and every evening, "Do it again" to the moon. It may not be automatic necessity that makes all daisies alike; it may be that God makes every daisy separately, but has never got tired of making them. It may be that He has the eternal appetite of infancy; for we have sinned and grown old, and our Father is younger than we.
+
+## chesterton-virtues-gone-mad
+author: G. K. Chesterton
+source: Orthodoxy
+url: ./reading/orthodoxy/
+drop_cap: t-1vtfzdb
+
+> The modern world is full of the old Christian virtues gone mad. The virtues have gone mad because they have been isolated from each other and are wandering alone. Thus some scientists care for truth; and their truth is pitiless. Thus some humanitarians only care for pity; and their pity (I am sorry to say) is often untruthful... The modern world is not evil; in some ways the modern world is far too good. It is full of wild and wasted virtues.
