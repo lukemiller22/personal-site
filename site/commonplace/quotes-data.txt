@@ -191,3 +191,27 @@ url: ./reading/orthodoxy/
 drop_cap: t-1vtfzdb
 
 > The modern world is full of the old Christian virtues gone mad. The virtues have gone mad because they have been isolated from each other and are wandering alone. Thus some scientists care for truth; and their truth is pitiless. Thus some humanitarians only care for pity; and their pity (I am sorry to say) is often untruthful... The modern world is not evil; in some ways the modern world is far too good. It is full of wild and wasted virtues.
+
+## kreeft-great-art
+author: Peter Kreeft
+source: The Platonic Tradition
+url: ./reading/platonic-tradition/
+drop_cap: g-p05
+
+> Great art is not only a memory of Paradise Lost but also an anticipation of Paradise Regained; a hint, a hope, an appetizer, of future bliss. The world is like a scrim, a thin semi-transparent screen between the audience and the unseen reality behind the screen. And the artist knows how to light up that screen and show us those imprints. Great artists are like prophets, mediating between two worlds.
+
+## kreeft-walls-of-thought
+author: Peter Kreeft
+source: The Platonic Tradition
+url: ./reading/platonic-tradition/
+drop_cap: o-p03
+
+> Our minds bump up against the objective and unchangeable reality of 2 + 2 = 4, or “triangles always have 180 degrees,” or “justice is a virtue,” or “effects must have causes.” Our bodies bump up against real physical walls that we can’t walk through, and our minds just as really and truly and unarguably bump up against real walls of thought that it’s simply impossible to knock down or change. Triangles and virtues are no less real than physical walls and rocks. If the truths of mathematics and metaphysics were merely mental, if we made them up, then we could change them, as we can change unicorns or mermaids or hobbits. But we can’t. And the same is true of the laws of ethics. If justice were simply man-made, we could change it just as we can change traffic laws. But we can’t. We can’t make genocide right or honesty wrong. We discover them; we don’t invent them. And where do we discover them? Where are they? In the world outside the cave.
+
+## kreeft-prior-question
+author: Peter Kreeft
+source: The Platonic Tradition
+url: ./reading/platonic-tradition/
+drop_cap: y-p08
+
+> You can answer the ethical question—What should we be and do, individually and socially? What is the good life and the good society?—only if you answer the prior anthropological question—What is a human being? Is humanity merely a lucky cosmic accident, a fortunate arrangement of molecules, a chemical equation, an evolved slime pool, an animal which has learned to wear clothes? Is Mind merely Brain? Or—the opposite extreme—is man really God in disguise? Or at least a god or an angel? Or is man a double thing, half beast, half angel? Or is he something between beast and angel? But you can answer this anthropological question—What is man?—only if you answer the prior metaphysical question—What is? What is real? What is reality?
