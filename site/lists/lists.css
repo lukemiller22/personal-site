@@ -105,7 +105,7 @@
   html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; --rule: #DAD8CE; }
   body { background: #fff; }
   .site-shell { width: 100%; padding: 0; }
-  .site-nav, .theme-toggle, .lists-toolbar, .skip-link, .site-footer { display: none; }
+  .site-nav, .theme-toggle, .lists-toolbar, .skip-link { display: none; }
   .list-cards, .list-cards.is-masonry { display: block; column-count: 2; column-gap: 16px; }
   .list-cards > li { display: inline-block; width: 100%; margin-bottom: 16px; break-inside: avoid; grid-row-end: auto !important; }
 }

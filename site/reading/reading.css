@@ -101,7 +101,7 @@
   html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; }
   body { background: #fff; }
   .site-shell { width: 100%; padding: 0; }
-  .site-nav, .theme-toggle, .reading-toolbar, .skip-link, .site-footer { display: none; }
+  .site-nav, .theme-toggle, .reading-toolbar, .skip-link { display: none; }
   .reading-table tr { break-inside: avoid; }
   .reference-card { break-inside: avoid; }
 }

@@ -132,7 +132,7 @@
   /* Type scale: seven steps. Phones step down once, in the media query below, so no
      component needs its own small-screen font sizes. */
   --text-label: 12px;  /* small uppercase labels, card dates */
-  --text-meta: 14px;   /* dates, captions, filters, sidenotes, footer */
+  --text-meta: 14px;   /* dates, captions, filters, sidenotes */
   --text-base: 16px;   /* navigation, descriptions, authors */
   --text-row: 18px;    /* row titles, section headings, project names */
   --text-prose: 21px;  /* essay, About, site title */
@@ -150,7 +150,7 @@
   --page-top: 56px;
   --header-gap: 56px;    /* header to first content */
   --section-gap: 64px;
-  --footer-gap: 80px;
+  --footer-gap: 56px;
 
   --radius-sm: 3px;      /* small things: photos, checkboxes, focus rings */
   --radius-md: 6px;      /* surfaces: cards */
@@ -190,7 +190,7 @@ html[data-theme="dark"] {
     --page-top: 32px;
     --header-gap: 48px;
     --section-gap: 48px;
-    --footer-gap: 64px;
+    --footer-gap: 48px;
   }
 }
 
@@ -573,9 +573,19 @@ a.entry-title:is(:hover, :focus-visible) { color: var(--link-hover); text-decora
 
 .site-footer {
   margin-top: var(--footer-gap);
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
   color: var(--muted);
-  font-size: var(--text-meta);
+  font-size: 14px;
   line-height: 20px;
+}
+
+:is(main:has(.essay-body), .photos-page) + .site-footer { max-width: var(--measure); }
+.site-footer p { margin: 0; }
+.site-footer a:not(:hover, :focus-visible) { color: inherit; }
+
+@media print {
+  .site-footer { display: none; }
 }
 
 @media (max-width: 620px) {

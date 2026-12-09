@@ -194,7 +194,7 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
   html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; --surface: #fff; --rule: #DAD8CE; --link-hover: #1A4F8C; }
   body { background: #fff; }
   .site-shell { width: 100%; padding: 0; }
-  .site-nav, .theme-toggle, .skip-link, .site-footer { display: none; }
+  .site-nav, .theme-toggle, .skip-link { display: none; }
   .essay-body { min-height: 0 !important; }
   .paragraph-notes { margin-top: 12px !important; display: block !important; }
   /* Paper has no tap, so every note prints, open or not. */
