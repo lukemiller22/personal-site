@@ -88,22 +88,6 @@ drop_cap: b-r2
 
 > But you cannot go on ‘explaining away’ for ever: you will find that you have explained explanation itself away. You cannot go on ‘seeing through’ things for ever. The whole point of seeing through something is to see something through it. It is good that the window should be transparent, because the street or garden beyond it is opaque. How if you saw through the garden too? It is no use trying to ‘see through’ first principles. If you see through everything, then everything is transparent. But a wholly transparent world is an invisible world. To ‘see through’ all things is the same as not to see.
 
-## adler-poets-and-progress
-author: Mortimer Adler
-source: The Syntopicon
-url: ./reading/syntopicon/
-drop_cap: t-p06
-
-> The philosophers and scientists frequently feel assured that they can improve upon their predecessors. The poets, for the most part, wish only to do as well.
-
-## adler-knowledge-and-wisdom
-author: Mortimer Adler
-source: The Syntopicon
-url: ./reading/syntopicon/
-drop_cap: w-p05
-
-> We believe that, with the centuries, knowledge can be steadily increased and learning advanced, but we do not suppose that the same progress can be achieved in wisdom. The individual may grow in wisdom. The race does not seem to.
-
 ## lewis-a-thousand-men
 author: C. S. Lewis
 source: An Experiment in Criticism
@@ -160,14 +144,6 @@ drop_cap: n-r2
 
 > Nothing strikes me more when I read the controversies of past ages than the fact that both sides were usually assuming without question a good deal which we should now absolutely deny. They thought that they were as completely opposed as two sides could be, but in fact they were all the time secretly united—united with each other and against earlier and later ages—by a great mass of common assumptions.
 
-## glyer-art-of-giving-feedback
-author: Diana Pavlac Glyer
-source: Bandersnatch, chapter 8
-url: ./reading/bandersnatch/
-drop_cap: i-r4
-
-> Ideas arise in conversation. Projects emerge when two strong personalities argue, and then, intrigued by new possibilities, agree to work together. A quiet suggestion leads to a whole new point of view. Caustic critique gives rise to a different vision altogether. Two inventions by two different creators take shape along parallel lines, enhancing both. An idea contributed by someone from an entirely different discipline proves the key to breakthrough. Collaborators combine knowledge and experience from wildly different sources, providing needed information that others do not (and could not) know. More and more, normal creativity starts to look a lot less like a lone genius struck with a single breathtaking insight and a whole lot more like a series of sparks coming from different directions, each spark inspiring something new.
-
 ## chesterton-golden-ship
 author: G. K. Chesterton
 source: Orthodoxy
@@ -215,3 +191,11 @@ url: ./reading/platonic-tradition/
 drop_cap: y-p08
 
 > You can answer the ethical question—What should we be and do, individually and socially? What is the good life and the good society?—only if you answer the prior anthropological question—What is a human being? Is humanity merely a lucky cosmic accident, a fortunate arrangement of molecules, a chemical equation, an evolved slime pool, an animal which has learned to wear clothes? Is Mind merely Brain? Or—the opposite extreme—is man really God in disguise? Or at least a god or an angel? Or is man a double thing, half beast, half angel? Or is he something between beast and angel? But you can answer this anthropological question—What is man?—only if you answer the prior metaphysical question—What is? What is real? What is reality?
+
+## lewis-far-too-easily-pleased
+author: C. S. Lewis
+source: The Weight of Glory
+url: ./reading/weight-of-glory/
+drop_cap: i-r4
+
+> It would seem that Our Lord finds our desires not too strong, but too weak. We are half-hearted creatures, fooling about with drink and sex and ambition when infinite joy is offered us, like an ignorant child who wants to go on making mud pies in a slum because he cannot imagine what is meant by the offer of a holiday at the sea. We are far too easily pleased.
