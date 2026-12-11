@@ -94,7 +94,7 @@ window.SiteQuotes = (() => {
       if (!href) return null;
       const url = new URL(href);
       if (url.origin !== location.origin && url.host !== 'lukemiller.site') return null;
-      return decodeURIComponent(url.pathname).match(/\/reading\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:index\.html)?$/)?.[1] || null;
+      return decodeURIComponent(url.pathname).match(/\/books\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:index\.html)?$/)?.[1] || null;
     } catch (_) {
       return null;
     }

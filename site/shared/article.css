@@ -1,0 +1,268 @@
+.article-header { max-width: var(--measure); margin-bottom: 40px; }
+
+/* styles.css balances headings, which evens out their lines. On content pages (Writing,
+   Reading, Lists, About) headings fill each line instead and break where they run out of
+   room, so a title is never split early just to balance it. */
+main :is(h1, h2, h3) { text-wrap: wrap; }
+
+.essay-body { position: relative; max-width: var(--measure); }
+
+.essay-body h2 {
+  margin: 48px 0 16px;
+  font-size: var(--text-h2);
+  font-weight: 500;
+  line-height: var(--leading-h2);
+  letter-spacing: -.015em;
+}
+
+.essay-body h3 {
+  margin: 32px 0 16px;
+  font-size: var(--text-prose);
+  font-weight: 500;
+  line-height: var(--leading-h2);
+  letter-spacing: -.01em;
+}
+
+.essay-body h4 {
+  margin: 24px 0 12px;
+  font-size: var(--text-row);
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.prose-block { margin-bottom: 24px; }
+
+.prose-block > p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+.essay-body strong { font-weight: 600; }
+
+.prose-list > :is(ul, ol) {
+  margin: 0;
+  padding-left: 28px;
+  font-family: var(--font-serif);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+.prose-list li { padding-left: 4px; }
+.prose-list li + li { margin-top: 8px; }
+.prose-list li::marker { color: var(--muted); }
+.prose-list li > :is(ul, ol) { margin: 8px 0 0; padding-left: 24px; }
+
+.prose-quotation {
+  --quotation-inset: 32px;
+  margin: 40px 0;
+}
+.prose-quotation blockquote {
+  margin: 0;
+  padding: 0 var(--quotation-inset) 0 calc(var(--quotation-inset) - 2px);
+  border-left: 2px solid var(--rule);
+  font-family: var(--font-serif);
+  font-size: calc(var(--text-prose) - 1px);
+  line-height: 1.6;
+}
+.prose-quotation blockquote p { margin: 0; }
+.prose-quotation blockquote p + p { margin-top: 24px; }
+.prose-quotation figcaption {
+  margin: 14px var(--quotation-inset) 0;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  line-height: 20px;
+}
+
+.prose-table-wrap { max-width: 100%; overflow-x: auto; }
+.prose-table-wrap:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+.prose-table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 24px;
+}
+.prose-table :is(th, td) { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; text-align: left; }
+.prose-table th { font-weight: 600; }
+.prose-table :is(th, td):last-child { padding-right: 0; }
+
+/* Markers are quiet superscripts, not underlined links, with a touch area much larger
+   than the digit (the digit alone is about 6px wide). */
+.note-ref {
+  position: relative;
+  margin-left: 1px;
+  font-family: var(--font-sans);
+  font-size: .68em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Links in running text underline in the text color itself, at full strength, so they read as
+   links at a glance. The faint site-wide underline stays for lists of titles, where being a
+   link is obvious from context. */
+.essay-body a { text-decoration-color: currentColor; }
+
+.note-ref::before { content: ""; position: absolute; inset: -6px -8px; }
+@media (pointer: coarse) { .note-ref::before { inset: -10px -12px; } }
+.note-ref sup { vertical-align: super; line-height: 0; }
+
+/* Sidenotes. Narrow screens: under the paragraph they belong to, set off by a thin
+   rule on the left, no filled box. Wide screens: in the right margin (below). */
+.paragraph-notes { margin-top: 12px; }
+
+.sidenote {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  padding: 4px 0 4px 12px;
+  border-left: 2px solid var(--rule);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  line-height: 20px;
+  scroll-margin-top: 20px;
+}
+
+.sidenote + .sidenote { margin-top: 8px; }
+.sidenote--unnumbered { display: block; }
+.sidenote:target, .sidenote:focus { border-left-color: var(--link); }
+.note-number { color: var(--text); font-variant-numeric: tabular-nums; }
+
+/* Narrow screens, scripting on: a note stays hidden until the reader taps its marker, and
+   a second tap hides it again (article.js flips .is-open and the marker's aria-expanded).
+   CSS does the hiding, so nothing flashes before the script runs. With scripting off, or in a
+   browser without this media feature, every note simply stays under its paragraph.
+   The breakpoint is the margin breakpoint below; article.js uses the same number. */
+@media (max-width: 1199.98px) and (scripting: enabled) {
+  .sidenote:not(.is-open) { display: none; }
+  .sidenote.is-open { border-left-color: var(--link); }
+  .sidenote { scroll-margin-bottom: 20px; }
+  /* A flex gap spaces the notes that are open; a hidden note adds nothing. */
+  .paragraph-notes { display: flex; flex-direction: column; gap: 8px; }
+  .paragraph-notes:not(:has(.is-open)) { display: none; }
+  .sidenote + .sidenote { margin-top: 0; }
+  .note-ref[aria-expanded="true"] { color: var(--link); }
+}
+
+.essay-figure { margin: 40px 0 32px; }
+.essay-figure img { display: block; width: 100%; height: auto; }
+.essay-figure figcaption { margin-top: 12px; color: var(--muted); font-size: var(--text-meta); line-height: 20px; }
+
+/* Consecutive images in article content share a quiet, two-column gallery. */
+.essay-body .image-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 24px;
+  margin: 28px 0 32px;
+}
+.essay-body .image-gallery .essay-figure { min-width: 0; margin: 0; }
+.essay-body .image-gallery img { aspect-ratio: 1; object-fit: contain; }
+.essay-body .image-gallery figcaption { margin-top: 10px; font-style: normal; }
+
+@media (max-width: 460px) {
+  .essay-body .image-gallery { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* The margin needs room: the column (720) plus 32 + 248 for the note, plus air on
+   the right. 1200px leaves at least 45px even with a classic scrollbar.
+   article.js uses the same number; change them together. */
+@media (min-width: 1200px) {
+  html.sidenotes-ready .paragraph-notes { margin: 0; }
+  html.sidenotes-ready .sidenote {
+    position: absolute;
+    left: calc(100% + 32px);
+    width: 248px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  html.sidenotes-ready .sidenote:target,
+  html.sidenotes-ready .sidenote:focus { outline: 1px solid var(--link); outline-offset: 5px; border-radius: var(--radius-sm); }
+}
+
+@media (max-width: 540px) {
+  .article-header { margin-bottom: 32px; }
+  .essay-body h2 { margin-top: 40px; }
+  .prose-quotation { --quotation-inset: 20px; margin: 32px 0; }
+}
+
+@media print {
+  html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; --surface: #fff; --rule: #DAD8CE; --link-hover: #1A4F8C; }
+  body { background: #fff; }
+  .site-shell { width: 100%; padding: 0; }
+  .site-nav, .theme-toggle, .skip-link { display: none; }
+  .essay-body { min-height: 0 !important; }
+  .paragraph-notes { margin-top: 12px !important; display: block !important; }
+  /* Paper has no tap, so every note prints, open or not. */
+  .sidenote:not(.is-open) { display: grid !important; }
+  .sidenote--unnumbered:not(.is-open) { display: block !important; }
+  .sidenote + .sidenote { margin-top: 8px !important; }
+  .sidenote { position: static !important; width: auto !important; padding: 4px 0 4px 12px !important; border-left: 2px solid var(--rule) !important; }
+  .essay-figure, .prose-block { break-inside: avoid; }
+  .prose-table-wrap { overflow: visible; }
+  .prose-table { min-width: 0; }
+  .prose-quotation { break-inside: avoid; }
+}
+
+/* Linked references: the pages that mention this entry, as cards two across the reading
+   column, wrapping into rows down the page. Every card is the same size on every page, so
+   a long title or excerpt is cut short (see the clamps below) instead of making its card
+   taller.  */
+.linked-references {
+  max-width: var(--measure);
+  margin-top: 40px;
+}
+.reference-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.reference-card {
+  /* 1px borders + 16px above and 18px below the text + a 2-line title (48px) + 8px +
+     a 4-line excerpt (80px). */
+  height: 172px;
+  padding: 16px 18px 18px;
+  overflow: hidden;
+}
+.reference-card h3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: -.005em;
+}
+/* The whole card is the link: its title stretches over it. */
+.reference-card h3 a { text-decoration: none; }
+.reference-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.reference-card h3 a:focus-visible { outline: none; }
+.reference-card:has(h3 a:focus-visible) { outline: 2px solid var(--link); outline-offset: 2px; }
+.reference-card p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: var(--text-meta);
+  line-height: 20px;
+}
+
+@media (max-width: 540px) {
+  .reference-cards { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media print {
+  .reference-card { break-inside: avoid; }
+}

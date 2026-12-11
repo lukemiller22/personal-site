@@ -1,0 +1,66 @@
+/* The table sits under the title. */
+.reading-page .reading-table-wrap { margin-top: 24px; }
+
+/* Detail titles use the same reading width as essay titles. */
+.reading-record .reading-intro { max-width: var(--measure); }
+
+/* The author follows the title after a dash, quieter than the title, and drops to the next
+   line whole when the two don't fit together. The dates line and the stars under it are
+   the shared detail-page rules in styles.css. */
+.reading-intro .byline { color: var(--muted); white-space: nowrap; }
+
+/* The book itself: a small cover beside the full title and publication details. Without a
+   cover image the text simply takes the whole column. */
+.book-details {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: var(--measure);
+  margin-top: 40px;
+}
+.book-cover {
+  flex: none;
+  width: 96px;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+.book-details > div { min-width: 0; }
+.book-title,
+.book-subtitle {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-row);
+  line-height: 24px;
+}
+.book-subtitle { color: var(--muted); }
+.book-translator,
+.book-details dl {
+  margin: 8px 0 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  line-height: 22px;
+}
+.book-details dl > div {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 12px;
+}
+.book-details dt { color: var(--muted); font-weight: 400; }
+.book-details dd { margin: 0; }
+.book-details dd a:is(:hover, :focus-visible) { color: var(--link-hover); }
+
+.reading-body { margin-top: 40px; }
+
+@media (max-width: 540px) {
+    .book-details { margin-top: 32px; gap: 16px; }
+  .book-cover { width: 80px; }
+  .reading-body { margin-top: 32px; }
+}
+
+@media print {
+  html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; }
+  body { background: #fff; }
+  .site-shell { width: 100%; padding: 0; }
+  .site-nav, .theme-toggle, .skip-link { display: none; }
+  .reading-table tr { break-inside: avoid; }
+}

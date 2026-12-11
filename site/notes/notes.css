@@ -1,0 +1,54 @@
+/* Note pages: the line above the title (Glossary, or Notes and the note's type). */
+.note-eyebrow {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-meta);
+  line-height: 1.5;
+}
+.note-eyebrow a { color: inherit; }
+.note-page .article-header { margin-bottom: 32px; }
+
+/* The Notes page: a row per note (title, type, development stage, date), filterable by type.
+   The filter buttons are a .choice-group (styles.css), hidden until notes.js runs. */
+.notes-toolbar { margin: 28px 0 8px; }
+.notes-toolbar[hidden], .note-entries > [hidden] { display: none; }
+.notes-toolbar[hidden] + p + .note-entries { margin-top: 28px; }
+.notes-toolbar .choice-group { flex-wrap: wrap; row-gap: 8px; }
+.note-entries { list-style: none; margin: 0; padding: 0; }
+.note-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 16% 10% 16%;
+  align-items: baseline;
+  padding: 5px 0;
+}
+.note-item h2 {
+  min-width: 0;
+  margin: 0;
+  padding-right: 16px;
+  font-size: var(--text-row);
+  font-weight: 400;
+  line-height: 24px;
+  overflow-wrap: anywhere;
+}
+.note-item .note-type, .note-item time {
+  color: var(--muted);
+  font-size: var(--text-meta);
+  white-space: nowrap;
+}
+.note-item time { font-variant-numeric: tabular-nums; text-align: right; }
+
+@media (max-width: 620px) {
+  .note-item { grid-template-columns: auto auto minmax(0, 1fr); gap: 0 16px; }
+  .note-item h2 { grid-column: 1 / -1; padding-right: 0; }
+  .note-item .note-type, .note-item .stage-cell, .note-item time { line-height: 18px; }
+  .note-item time { text-align: left; }
+}
+
+@media print {
+  html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; }
+  body { background: #fff; }
+  .site-shell { width: 100%; padding: 0; }
+  .site-nav, .theme-toggle, .notes-toolbar, .skip-link { display: none; }
+  .note-item { break-inside: avoid; }
+}
