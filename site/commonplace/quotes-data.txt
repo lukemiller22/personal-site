@@ -24,14 +24,6 @@ drop_cap: t-r1
 
 > There are no ordinary people. You have never talked to a mere mortal. Nations, cultures, arts, civilizations—these are mortal, and their life is to ours as the life of a gnat. But it is immortals whom we joke with, work with, marry, snub, and exploit—immortal horrors or everlasting splendors. This does not mean that we are to be perpetually solemn. We must play. But our merriment must be of that kind (and it is, in fact, the merriest kind) which exists between people who have, from the outset, taken each other seriously—no flippancy, no superiority, no presumption.
 
-## wilson-language
-author: N. D. Wilson
-source: Notes from the Tilt-a-Whirl
-url: ./books/notes-from-the-tilt-a-whirl/
-drop_cap: i-p07
-
-> Imagine a poem written with such enormous three-dimensional words that we had to invent a smaller word to reference each of the big ones; that we had to rewrite the whole thing in shorthand, smashing it into two dimensions, just to talk about it. Or don’t imagine it. Look outside. Human language is our attempt at navigating God’s language; it is us running between the lines of His epic, climbing on the vowels and building houses out of the consonants.
-
 ## berry-speaking
 author: Wendell Berry
 source: Standing by Words
@@ -120,14 +112,6 @@ drop_cap: e-r2
 
 > Every age has its own outlook. It is specially good at seeing certain truths and specially liable to make certain mistakes. We all, therefore, need the books that will correct the characteristic mistakes of our own period. And that means the old books.
 
-## carson-real-knowledge
-author: D. A. Carson
-source: Exegetical Fallacies
-url: ./books/exegetical-fallacies/
-drop_cap: t-5x4cbw
-
-> This does not mean real knowledge is impossible. Rather, it means that real knowledge is close to impossible if we fail to recognize our own assumptions, questions, interests, and biases; but if we recognize them and, in dialogue with the text, seek to make allowances for them, we will be better able to avoid confusing our own world-views with those of the biblical writers.
-
 ## carson-drift-toward-holiness
 author: D. A. Carson
 source: For the Love of God
@@ -143,14 +127,6 @@ url: ./books/god-in-the-dock/
 drop_cap: n-r2
 
 > Nothing strikes me more when I read the controversies of past ages than the fact that both sides were usually assuming without question a good deal which we should now absolutely deny. They thought that they were as completely opposed as two sides could be, but in fact they were all the time secretly united—united with each other and against earlier and later ages—by a great mass of common assumptions.
-
-## chesterton-golden-ship
-author: G. K. Chesterton
-source: Orthodoxy
-url: ./books/orthodoxy/
-drop_cap: t-1ada3wh
-
-> The fancy that the cosmos was not vast and void, but small and cosy, had a fulfilled significance now, for anything that is a work of art must be small in the sight of the artist; to God the stars might be only small and dear, like diamonds. And my haunting instinct that somehow good was not merely a tool to be used, but a relic to be guarded, like the goods from Crusoe's ship—even that had been the wild whisper of something originally wise, for, according to Christianity, we were indeed the survivors of a wreck, the crew of a golden ship that had gone down before the beginning of the world.
 
 ## chesterton-do-it-again
 author: G. K. Chesterton
