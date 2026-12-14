@@ -70,6 +70,7 @@ window.addEventListener('hashchange', openFromHash);
 
 function layoutSidenotes() {
   syncMarkers();
+  if (!essayBody) return; // a page with no body text has no notes to place
   essayBody.style.minHeight = '';
   sidenotes.forEach(note => { note.style.top = ''; });
   if (!wideMargin.matches) {

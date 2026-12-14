@@ -10,11 +10,8 @@
 .note-page .article-header { margin-bottom: 32px; }
 
 /* The Notes page: a row per note (title, type, development stage, date), filterable by type.
-   The filter buttons are a .choice-group (styles.css), hidden until notes.js runs. */
-.notes-toolbar { margin: 28px 0 8px; }
-.notes-toolbar[hidden], .note-entries > [hidden] { display: none; }
-.notes-toolbar[hidden] + p + .note-entries { margin-top: 28px; }
-.notes-toolbar .choice-group { flex-wrap: wrap; row-gap: 8px; }
+   The filter toolbar is shared (styles.css). */
+.type-toolbar[hidden] + p + .note-entries { margin-top: 28px; }
 .note-entries { list-style: none; margin: 0; padding: 0; }
 .note-item {
   display: grid;
@@ -49,6 +46,6 @@
   html[data-theme] { --page: #fff; --text: #282726; --muted: #6F6E69; }
   body { background: #fff; }
   .site-shell { width: 100%; padding: 0; }
-  .site-nav, .theme-toggle, .notes-toolbar, .skip-link { display: none; }
+  .site-nav, .theme-toggle, .type-toolbar, .skip-link { display: none; }
   .note-item { break-inside: avoid; }
 }

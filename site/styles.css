@@ -438,6 +438,11 @@ main { margin-top: var(--header-gap); }
 .choice-group button[aria-pressed="true"] { color: var(--text); }
 .choice-group button:is(:hover, :focus-visible) { color: var(--link-hover); }
 
+/* The type filter on the Notes and References pages, hidden until type-filter.js runs. */
+.type-toolbar { margin: 28px 0 8px; }
+.type-toolbar[hidden], [data-filter-entries] > [hidden] { display: none; }
+.type-toolbar .choice-group { flex-wrap: wrap; row-gap: 8px; }
+
 /* The home page's opening quotation lives in home.css. */
 .home-section { margin-top: var(--section-gap); }
 

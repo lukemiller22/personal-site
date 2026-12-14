@@ -3,3 +3,11 @@
    with a heading, so the title-to-text distance matches the essays', which open with
    a paragraph. */
 .about-page .essay-body > :first-child { margin-top: 0; }
+
+/* About is a page in the navigation, so its title matches the other section pages,
+   not the serif titles of detail pages. */
+.about-page h1 {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: -.025em;
+}

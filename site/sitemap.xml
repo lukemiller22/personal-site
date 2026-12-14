@@ -2,22 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lukemiller.site/</loc></url>
   <url><loc>https://lukemiller.site/about/</loc></url>
-  <url><loc>https://lukemiller.site/books/</loc></url>
-  <url><loc>https://lukemiller.site/books/abolition-of-man/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://lukemiller.site/books/bandersnatch/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://lukemiller.site/books/exegetical-fallacies/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://lukemiller.site/books/experiment-in-criticism/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://lukemiller.site/books/for-the-love-of-god/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://lukemiller.site/books/god-in-the-dock/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://lukemiller.site/books/my-man-jeeves/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://lukemiller.site/books/notes-from-the-tilt-a-whirl/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://lukemiller.site/books/orthodoxy/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://lukemiller.site/books/platonic-tradition/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://lukemiller.site/books/standing-by-words/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://lukemiller.site/books/studies-in-words/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://lukemiller.site/books/surprised-by-joy/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://lukemiller.site/books/syntopicon/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://lukemiller.site/books/weight-of-glory/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://lukemiller.site/commonplace/</loc></url>
   <url><loc>https://lukemiller.site/essays/</loc></url>
   <url><loc>https://lukemiller.site/essays/chronological-snobbery-and-the-syntopicon/</loc><lastmod>2026-11-17</lastmod></url>
@@ -59,4 +43,20 @@
   <url><loc>https://lukemiller.site/notes/verbicide/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://lukemiller.site/photos/</loc></url>
   <url><loc>https://lukemiller.site/projects/</loc></url>
+  <url><loc>https://lukemiller.site/references/</loc></url>
+  <url><loc>https://lukemiller.site/references/abolition-of-man/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://lukemiller.site/references/bandersnatch/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://lukemiller.site/references/exegetical-fallacies/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://lukemiller.site/references/experiment-in-criticism/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://lukemiller.site/references/for-the-love-of-god/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://lukemiller.site/references/god-in-the-dock/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://lukemiller.site/references/my-man-jeeves/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://lukemiller.site/references/notes-from-the-tilt-a-whirl/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://lukemiller.site/references/orthodoxy/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://lukemiller.site/references/platonic-tradition/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lukemiller.site/references/standing-by-words/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://lukemiller.site/references/studies-in-words/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://lukemiller.site/references/surprised-by-joy/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://lukemiller.site/references/syntopicon/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://lukemiller.site/references/weight-of-glory/</loc><lastmod>2026-11-25</lastmod></url>
 </urlset>
