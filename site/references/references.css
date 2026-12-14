@@ -1,5 +1,20 @@
-/* The table sits under the type filter. */
-.reading-page .reading-table-wrap { margin-top: 24px; }
+/* The table sits under the type filter, as close as the Notes list does. */
+.reading-page .type-toolbar[hidden] + p + .reading-table-wrap { margin-top: 28px; }
+
+/* Columns line up with the Notes page: title, type, rating (there, development stage), date.
+   Keep these widths in step with .note-item in notes/notes.css. */
+.reading-page .reading-table col:nth-child(1) { width: 58%; }
+.reading-page .reading-table col:nth-child(2) { width: 16%; }
+.reading-page .reading-table col:nth-child(3) { width: 10%; }
+.reading-page .reading-table col:nth-child(4) { width: 16%; }
+
+/* The creator follows the title, quieter, and drops to the next line whole if they don't fit. */
+.reading-table .creator { margin-left: 8px; color: var(--muted); font-size: var(--text-base); white-space: nowrap; }
+.reading-table .reference-type span { color: var(--muted); font-size: var(--text-meta); line-height: 1; white-space: nowrap; }
+
+@media (max-width: 620px) {
+  .reading-page .reading-table td.reference-type { font-size: var(--text-meta); }
+}
 
 /* Detail titles use the same reading width as essay titles. */
 .reading-record .reading-intro { max-width: var(--measure); }
