@@ -8,8 +8,6 @@
 .reading-page .reading-table col:nth-child(3) { width: 10%; }
 .reading-page .reading-table col:nth-child(4) { width: 16%; }
 
-/* The creator follows the title, quieter, and drops to the next line whole if they don't fit. */
-.reading-table .creator { margin-left: 8px; color: var(--muted); font-size: var(--text-base); white-space: nowrap; }
 .reading-table .reference-type span { color: var(--muted); font-size: var(--text-meta); line-height: 1; white-space: nowrap; }
 
 @media (max-width: 620px) {

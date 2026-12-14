@@ -519,12 +519,15 @@ a.entry-title:is(:hover, :focus-visible) { color: var(--link-hover); text-decora
   clip-path: inset(50%);
 }
 
-.reading-table col:nth-child(1) { width: 42%; }
-.reading-table col:nth-child(2) { width: 30%; }
-.reading-table col:nth-child(3) { width: 12%; }
-.reading-table col:nth-child(4) { width: 16%; }
+/* Title, stars, date: the homepage's columns. The References page adds a type column
+   and sets its own widths (references/references.css). */
+.reading-table col:nth-child(1) { width: 72%; }
+.reading-table col:nth-child(2) { width: 12%; }
+.reading-table col:nth-child(3) { width: 16%; }
 .reading-table td { padding: 5px 16px 5px 0; vertical-align: baseline; }
-.reading-table td:nth-child(4) { padding-right: 0; text-align: right; }
+.reading-table td:last-child { padding-right: 0; text-align: right; }
+/* The creator follows the title, quieter, and drops to the next line whole if they don't fit. */
+.reading-table .creator { margin-left: 8px; color: var(--muted); font-size: var(--text-base); white-space: nowrap; }
 /* line-height: 1 stops the smaller inline text from stretching the 24px line by a pixel. */
 .reading-table time { color: var(--muted); font-size: var(--text-meta); line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
@@ -594,7 +597,7 @@ a.entry-title:is(:hover, :focus-visible) { color: var(--link-hover); text-decora
 }
 
 @media (max-width: 620px) {
-  /* Reading records stack: title on its own line, then author, rating and date
+  /* Reading records stack: title and creator, then rating and date
      on a quiet second line (the same shape as a Writing row on a phone). */
   .reading-table, .reading-table tbody { display: block; }
   .reading-table colgroup { display: none; }
@@ -602,8 +605,7 @@ a.entry-title:is(:hover, :focus-visible) { color: var(--link-hover); text-decora
   .reading-table td { display: block; padding: 0; text-align: left; }
   .reading-table td:nth-child(1) { flex: 0 0 100%; }
   .reading-table td:not(:first-child) { line-height: 18px; }
-  .reading-table td:nth-child(2) { color: var(--muted); font-size: var(--text-base); }
-  .reading-table td:nth-child(4) { padding: 0; }
+  .reading-table td:last-child { padding: 0; }
   .reading-rating--none { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
   /* Writing rows stack the same way: title, then the stage and the date. */
