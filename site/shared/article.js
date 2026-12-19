@@ -47,6 +47,27 @@ function openFromHash() {
   noteFor(ref).scrollIntoView();
 }
 
+// Backlinks name the page being cited, so edits can move the mention without breaking the jump.
+function jumpToMention() {
+  const mention = /^#mention=((?:essays|notes|lists|references)\/[a-z0-9-]+)$/.exec(location.hash);
+  if (!mention || !essayBody) return;
+
+  const destination = new URL(`../../${mention[1]}/`, document.baseURI);
+  const normalize = path => path.replace(/\/index\.html$/, '/').replace(/\/$/, '');
+  const destinationPath = normalize(destination.pathname);
+  const link = [...essayBody.querySelectorAll('a[href]')].find(link => {
+    return link.origin === destination.origin && normalize(link.pathname) === destinationPath;
+  });
+  if (!link) return;
+
+  const note = link.closest('.sidenote');
+  if (note && togglesActive()) {
+    const marker = document.getElementById(note.dataset.ref);
+    if (marker) setOpen(marker, true);
+  }
+  link.scrollIntoView({behavior: 'instant', block: 'center', inline: 'nearest'});
+}
+
 document.addEventListener('click', event => {
   const ref = event.target.closest('.note-ref');
   if (!ref || !togglesActive()) return;
@@ -67,6 +88,7 @@ document.addEventListener('keydown', event => {
 });
 
 window.addEventListener('hashchange', openFromHash);
+window.addEventListener('hashchange', jumpToMention);
 
 function layoutSidenotes() {
   syncMarkers();
@@ -94,7 +116,11 @@ function layoutSidenotes() {
 }
 
 window.addEventListener('resize', layoutSidenotes);
-window.addEventListener('load', layoutSidenotes);
+window.addEventListener('load', () => {
+  layoutSidenotes();
+  // Run after the browser processes the initial fragment and the fonts settle.
+  Promise.resolve(document.fonts?.ready).then(() => setTimeout(jumpToMention, 0));
+});
 if (document.fonts) document.fonts.ready.then(layoutSidenotes);
 layoutSidenotes();
 openFromHash();

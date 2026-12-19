@@ -9,6 +9,10 @@
 .note-eyebrow a { color: inherit; }
 .note-page .article-header { margin-bottom: 32px; }
 
+/* Keep each point together. Let the note wrap into the remaining space. */
+.note-page[data-type="threads"] .prose-table { min-width: 0; }
+.note-page[data-type="threads"] .prose-table :is(th, td):first-child { white-space: nowrap; }
+
 /* The Notes page: a row per note (title, type, development stage, date), filterable by type.
    The filter toolbar is shared (styles.css). */
 .type-toolbar[hidden] + p + .note-entries { margin-top: 28px; }

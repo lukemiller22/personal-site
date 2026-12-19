@@ -12,7 +12,12 @@ function renderFilter() {
     if (!entry.hidden) count += 1;
   });
   filterButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === activeFilter)));
-  filterStatus.textContent = `${count} ${filterList.dataset.noun}${count === 1 ? '' : 's'}, ${filterList.dataset.order}.`;
+  let order = filterList.dataset.order;
+  if (activeFilter === 'scripture-chapters') order = 'in canonical order';
+  if (activeFilter === 'all' && filterList.querySelector('[data-type="scripture-chapters"]')) {
+    order = 'books by date followed by Scripture chapters in canonical order';
+  }
+  filterStatus.textContent = `${count} ${filterList.dataset.noun}${count === 1 ? '' : 's'}, ${order}.`;
 }
 
 function rememberFilter() {
