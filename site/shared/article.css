@@ -152,6 +152,21 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
 .essay-figure img { display: block; width: 100%; height: auto; }
 .essay-figure figcaption { margin-top: 12px; color: var(--muted); font-size: var(--text-meta); line-height: 20px; }
 
+.essay-figure--dated { position: relative; }
+.essay-figure--dated figcaption { font-family: var(--font-sans); }
+.essay-figure--dated .photo-title { display: block; color: var(--text); }
+.essay-figure--dated .photo-date { display: block; }
+
+@media screen and (min-width: 1200px) {
+  .essay-figure--dated figcaption {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 32px);
+    width: 248px;
+    margin-top: 0;
+  }
+}
+
 /* Consecutive images in article content share a quiet, two-column gallery. */
 .essay-body .image-gallery {
   display: grid;
