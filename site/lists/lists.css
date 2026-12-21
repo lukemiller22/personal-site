@@ -10,7 +10,7 @@
 
 /* Cards. The cards keep their order in the HTML (most recently updated first); a
    two-column grid places each one in the shorter column, so reading order stays
-   close to the DOM order while the columns stay balanced. lists.js measures each
+   close to the DOM order while the columns stay balanced. card-grid.js measures each
    card and sets its row span (a 1px row unit); without JavaScript the grid is two
    plain columns with a 16px gap. */
 .list-cards {

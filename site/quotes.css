@@ -1,5 +1,5 @@
 /* How a quotation looks: its drop cap, its first words in small capitals, and its
-   attribution. Shared by the homepage quotation and the Commonplace page. */
+   attribution. Shared by the homepage, Commonplace, and quotation cards. */
 .quote-list { list-style: none; margin: 0; padding: 0; }
 
 .quote-figure { margin: 0; font-size: var(--text-h2); }
@@ -65,6 +65,12 @@ html[data-theme="dark"] .quote-cap--light { display: none; }
 
 .quote-figure cite a { color: inherit; text-decoration-color: var(--underline); }
 .quote-figure cite a:is(:hover, :focus-visible) { color: var(--link-hover); text-decoration-color: currentColor; }
+
+.quote-card { padding: 16px 18px 18px; }
+.quote-card .quote-figure { font-size: var(--text-row); }
+.quote-card .quote-cap { height: 3.15em; }
+.quote-card.quote-item--short .quote-cap { height: 2.55em; }
+.quote-card .quote-figure figcaption { margin-top: 14px; }
 
 @media (max-width: 540px) {
   .quote-cap { height: 3.55em; margin-right: .25em; }

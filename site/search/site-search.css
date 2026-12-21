@@ -1,0 +1,32 @@
+.search-page .quote-search { margin-top: 28px; }
+.search-status { margin: 20px 0 0; color: var(--muted); font-size: var(--text-meta); }
+.search-status:empty, .search-results:empty { display: none; }
+.search-results { margin-top: 12px; }
+
+.search-result-kind {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: var(--text-label);
+  line-height: 16px;
+}
+
+.search-results .reference-card p { -webkit-line-clamp: 3; }
+.search-results mark { background: var(--selection); color: var(--text); }
+
+.search-result--covered {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+}
+
+.search-result-cover {
+  display: block;
+  width: 100%;
+  max-height: 88px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+  object-position: left top;
+}

@@ -223,10 +223,8 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
   .prose-quotation { break-inside: avoid; }
 }
 
-/* Linked references: the pages that mention this entry, as cards two across the reading
-   column, wrapping into rows down the page. Every card is the same size on every page, so
-   a long title or excerpt is cut short (see the clamps below) instead of making its card
-   taller.  */
+/* Linked references sit two across the reading column. Cards with excerpts have a
+   fixed height, while full quotations take the space their text needs. */
 .linked-references {
   max-width: var(--measure);
   margin-top: 40px;
@@ -238,6 +236,11 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
   margin: 12px 0 0;
   padding: 0;
   list-style: none;
+}
+.reference-cards[data-card-grid] { align-items: start; }
+
+@media screen and (min-width: 541px) {
+  .reference-cards.is-masonry { grid-auto-rows: 1px; grid-auto-flow: dense; row-gap: 0; }
 }
 .reference-card {
   /* 1px borders + 16px above and 18px below the text + a 2-line title (48px) + 8px +
@@ -276,8 +279,9 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
 
 @media (max-width: 540px) {
   .reference-cards { grid-template-columns: minmax(0, 1fr); }
+  .reference-cards[data-card-grid] > li { grid-row-end: auto !important; }
 }
 
 @media print {
-  .reference-card { break-inside: avoid; }
+  .reference-cards > li { break-inside: avoid; grid-row-end: auto !important; }
 }

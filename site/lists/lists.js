@@ -27,23 +27,3 @@ viewButtons.forEach(button => button.addEventListener('click', () => {
 window.addEventListener('popstate', restoreView);
 restoreView();
 document.querySelector('.lists-toolbar').hidden = false;
-
-// Card layout. The grid uses 1px rows, so a card's height in pixels (plus the 16px
-// gap between cards) is the number of rows it spans. Each card is watched, so the
-// layout follows web fonts arriving, theme changes, and the window resizing.
-// Matches the 16px gap in lists.css.
-const CARD_GAP = 16;
-cardView.classList.add('is-masonry');
-
-if ('ResizeObserver' in window) {
-  const observer = new ResizeObserver(entries => {
-    entries.forEach(({ target }) => {
-      const height = Math.ceil(target.getBoundingClientRect().height);
-      if (height) target.parentElement.style.gridRowEnd = `span ${height + CARD_GAP}`;
-    });
-  });
-  cardView.querySelectorAll('.list-card').forEach(card => observer.observe(card));
-} else {
-  // Without ResizeObserver, fall back to the plain two-column grid.
-  cardView.classList.remove('is-masonry');
-}
