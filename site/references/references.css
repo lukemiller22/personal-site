@@ -17,27 +17,27 @@
 /* Detail titles use the same reading width as essay titles. */
 .reading-record .reading-intro { max-width: var(--measure); }
 
-/* The author follows the title after a dash, quieter than the title, and drops to the next
+/* The creator follows the title after a dash, quieter than the title, and drops to the next
    line whole when the two don't fit together. The dates line and the stars under it are
    the shared detail-page rules in styles.css. */
 .reading-intro .byline { color: var(--muted); white-space: nowrap; }
 
-/* The book itself: a small cover beside the full title and publication details. Without a
+/* A small cover beside the release details. Without a
    cover image the text simply takes the whole column. */
-.book-details {
+:is(.book-details, .album-details) {
   display: flex;
   align-items: flex-start;
   gap: 20px;
   max-width: var(--measure);
   margin-top: 40px;
 }
-.book-cover {
+:is(.book-cover, .album-cover) {
   flex: none;
   width: 96px;
   height: auto;
   border: 1px solid var(--rule);
 }
-.book-details > div { min-width: 0; }
+:is(.book-details, .album-details) > div { min-width: 0; }
 .book-title,
 .book-subtitle {
   margin: 0;
@@ -47,20 +47,21 @@
 }
 .book-subtitle { color: var(--muted); }
 .book-translator,
-.book-details dl {
+:is(.book-details, .album-details) dl {
   margin: 8px 0 0;
   font-family: var(--font-sans);
   font-size: var(--text-meta);
   line-height: 22px;
 }
-.book-details dl > div {
+:is(.book-details, .album-details) dl > div {
   display: grid;
   grid-template-columns: 80px minmax(0, 1fr);
   gap: 12px;
 }
-.book-details dt { color: var(--muted); font-weight: 400; }
-.book-details dd { margin: 0; }
-.book-details dd a:is(:hover, :focus-visible) { color: var(--link-hover); }
+.album-details dl { margin-top: 0; }
+:is(.book-details, .album-details) dt { color: var(--muted); font-weight: 400; }
+:is(.book-details, .album-details) dd { margin: 0; }
+:is(.book-details, .album-details) dd a:is(:hover, :focus-visible) { color: var(--link-hover); }
 
 .reading-body { margin-top: 40px; }
 
@@ -71,8 +72,8 @@
 }
 
 @media (max-width: 540px) {
-    .book-details { margin-top: 32px; gap: 16px; }
-  .book-cover { width: 80px; }
+  :is(.book-details, .album-details) { margin-top: 32px; gap: 16px; }
+  :is(.book-cover, .album-cover) { width: 80px; }
   .reading-body { margin-top: 32px; }
 }
 
