@@ -428,6 +428,7 @@ a:focus-visible, button:focus-visible {
 main { margin-top: var(--header-gap); }
 
 [id^="search-passage-"] { scroll-margin-top: 24px; }
+[id^="search-passage-"]:target:focus { outline: none; }
 
 /* Controls that choose one of a few options (Reading filters, the Lists view switch).
    Text or icon, muted until selected; the selected one is the darker one, never

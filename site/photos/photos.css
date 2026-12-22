@@ -27,7 +27,8 @@
 .photo-entry:last-child { margin-bottom: 0; }
 .photo-entry img {
   display: block;
-  width: auto;
+  /* Reserve space before lazy images load so photo links scroll to the right place. */
+  width: min(var(--photo-width) * 1px, 70vh * var(--photo-width) / var(--photo-height));
   height: auto;
   max-width: 100%;
   max-height: 70vh;
