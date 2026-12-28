@@ -55,7 +55,12 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
 
 /* Verse: one span per line, each space of source indent an em. A line too long for the
    column wraps with a deeper hanging indent, so it is not read as a new line. */
-.verse-stanza { margin: 0; }
+.verse-stanza {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
 .verse-stanza + .verse-stanza { margin-top: 24px; }
 .verse-line {
   display: block;
