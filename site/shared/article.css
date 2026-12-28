@@ -53,6 +53,19 @@ main :is(h1, h2, h3) { text-wrap: wrap; }
 .prose-list li::marker { color: var(--muted); }
 .prose-list li > :is(ul, ol) { margin: 8px 0 0; padding-left: 24px; }
 
+/* Verse: one span per line, each space of source indent an em. A line too long for the
+   column wraps with a deeper hanging indent, so it is not read as a new line. */
+.verse-stanza { margin: 0; }
+.verse-stanza + .verse-stanza { margin-top: 24px; }
+.verse-line {
+  display: block;
+  padding-left: calc(var(--indent, 0) * var(--verse-step, 1em) + 2em);
+  text-indent: -2em;
+}
+@media (max-width: 540px) {
+  .verse { --verse-step: 0.6em; }
+}
+
 .prose-quotation {
   --quotation-inset: 32px;
   margin: 40px 0;

@@ -24,7 +24,7 @@
 
 /* A small cover beside the release details. Without a
    cover image the text simply takes the whole column. */
-:is(.book-details, .album-details) {
+:is(.book-details, .album-details, .poem-details) {
   display: flex;
   align-items: flex-start;
   gap: 20px;
@@ -37,7 +37,7 @@
   height: auto;
   border: 1px solid var(--rule);
 }
-:is(.book-details, .album-details) > div { min-width: 0; }
+:is(.book-details, .album-details, .poem-details) > div { min-width: 0; }
 .book-title,
 .book-subtitle {
   margin: 0;
@@ -47,21 +47,21 @@
 }
 .book-subtitle { color: var(--muted); }
 .book-translator,
-:is(.book-details, .album-details) dl {
+:is(.book-details, .album-details, .poem-details) dl {
   margin: 8px 0 0;
   font-family: var(--font-sans);
   font-size: var(--text-meta);
   line-height: 22px;
 }
-:is(.book-details, .album-details) dl > div {
+:is(.book-details, .album-details, .poem-details) dl > div {
   display: grid;
   grid-template-columns: 80px minmax(0, 1fr);
   gap: 12px;
 }
-.album-details dl { margin-top: 0; }
-:is(.book-details, .album-details) dt { color: var(--muted); font-weight: 400; }
-:is(.book-details, .album-details) dd { margin: 0; }
-:is(.book-details, .album-details) dd a:is(:hover, :focus-visible) { color: var(--link-hover); }
+:is(.album-details, .poem-details) dl { margin-top: 0; }
+:is(.book-details, .album-details, .poem-details) dt { color: var(--muted); font-weight: 400; }
+:is(.book-details, .album-details, .poem-details) dd { margin: 0; }
+:is(.book-details, .album-details, .poem-details) dd a:is(:hover, :focus-visible) { color: var(--link-hover); }
 
 .reading-body { margin-top: 40px; }
 
@@ -72,7 +72,7 @@
 }
 
 @media (max-width: 540px) {
-  :is(.book-details, .album-details) { margin-top: 32px; gap: 16px; }
+  :is(.book-details, .album-details, .poem-details) { margin-top: 32px; gap: 16px; }
   :is(.book-cover, .album-cover) { width: 80px; }
   .reading-body { margin-top: 32px; }
 }
