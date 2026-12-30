@@ -183,3 +183,11 @@ url: ./references/mortification-of-sin/
 drop_cap: d-p02
 
 > Do you mortify; do you make it your daily work; be always at it whilst you live; cease not a day from this work; be killing sin or it will be killing you.
+
+## lewis-happy-at-home
+author: C. S. Lewis
+source: The Weight of Glory
+url: ./references/weight-of-glory/
+drop_cap: t-p06
+
+> To be happy at home, said Johnson, is the end of all human endeavour. As long as we are thinking only of natural values we must say that the sun looks down on nothing half so good as a household laughing together over a meal, or two friends talking over a pint of beer, or a man alone reading a book that interests him; and that all economies, politics, laws, armies, and institutions, save insofar as they prolong and multiply such scenes, are a mere ploughing the sand and sowing the ocean, a meaningless vanity and vexation of spirit. Collective activities are, of course, necessary, but this is the end to which they are necessary.
